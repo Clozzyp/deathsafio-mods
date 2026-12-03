@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "required": true,
-  "downloadUrl": "https://github.com/Clozzyp/deathsafio-mods/releases/download/launcher-v1.0.3/DEATHSAFIO.Launcher.1.0.3.exe",
-  "notes": "Corrección automática de errores EPERM al descargar mods grandes y actualización obligatoria."
+  "downloadUrl": "https://github.com/Clozzyp/deathsafio-mods/releases/download/launcher-v1.0.4/DEATHSAFIO.Launcher.1.0.4.exe",
+  "notes": "Corrección de timeouts al descargar Java 21 o mods pesados y Fabric Loader 0.20.1."
 }
