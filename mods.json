@@ -342,7 +342,7 @@
     }
   ],
   "configZip": {
-    "url": "https://github.com/Clozzyp/deathsafio-mods/releases/download/v1.2/configs.zip",
-    "sha256": "a9f9aa35047033acaa7f285a548ef47712069c43bee8c0b94ec9e8747a400665"
+    "url": "https://github.com/Clozzyp/deathsafio-mods/releases/download/v1.3/configs.zip",
+    "sha256": "f460b18986acb71b342c63fbf78910c4b3ea3c582f62429eedd12aa10a2fe688"
   }
 }
