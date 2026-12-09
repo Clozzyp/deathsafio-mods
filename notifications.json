@@ -1,5 +1,12 @@
 [
   {
+    "id": "v1.0.6-speedrun-renewal",
+    "tag": "LAUNCHER",
+    "title": "Renovación del sistema: DEATHSAFIO SPEEDRUN",
+    "message": "Nueva identidad visual de DEATHSAFIO SPEEDRUN (icono y logo renovados), nuevo menú de FancyMenu v1.3 y mejoras en el actualizador automático para evitar errores al actualizar.",
+    "date": "08 Dic 2026"
+  },
+  {
     "id": "v1.0.2-redesign",
     "tag": "LAUNCHER",
     "title": "Actualización v1.0.2: Nuevo diseño y herramientas",
