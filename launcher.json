@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "required": true,
-  "downloadUrl": "https://github.com/Clozzyp/deathsafio-mods/releases/download/launcher-v1.0.5/DEATHSAFIO.Launcher.1.0.5.exe",
-  "setupUrl": "https://github.com/Clozzyp/deathsafio-mods/releases/download/launcher-v1.0.5/DEATHSAFIO.Launcher.Setup.1.0.5.exe",
-  "notes": "Nuevo icono de DEATHSAFIO SPEEDRUN, actualización de FancyMenu y corrección del actualizador automático."
+  "downloadUrl": "https://github.com/Clozzyp/deathsafio-mods/releases/download/launcher-v1.0.6/DEATHSAFIO.Launcher.1.0.6.exe",
+  "setupUrl": "https://github.com/Clozzyp/deathsafio-mods/releases/download/launcher-v1.0.6/DEATHSAFIO.Launcher.Setup.1.0.6.exe",
+  "notes": "Nuevo logo DEATHSAFIO SPEEDRUN dentro del launcher."
 }
